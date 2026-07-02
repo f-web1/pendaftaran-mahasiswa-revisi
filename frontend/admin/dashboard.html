@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin - Admin PMB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/figma-ui.css">
+</head>
+<body>
+<div class="fg-app">
+  <aside class="fg-sidebar">
+    <a class="fg-brand" href="dashboard.html"><span class="fg-brand-icon"><i class="fa-solid fa-user-shield"></i></span><span>Admin PMB</span></a>
+    <div class="fg-sidebar-section"><span class="fg-sidebar-title">Manajemen</span>
+      <a class="fg-side-link" href="dashboard.html"><i class="fa-solid fa-chart-pie"></i> Dashboard</a>
+      <a class="fg-side-link" href="pendaftaran.html"><i class="fa-solid fa-users"></i> Data Pendaftar</a>
+      <a class="fg-side-link" href="program-studi.html"><i class="fa-solid fa-building-columns"></i> Program Studi</a>
+      <a class="fg-side-link" href="pengaturan.html"><i class="fa-solid fa-gear"></i> Pengaturan</a>
+    </div>
+    <div class="fg-sidebar-bottom"><a class="fg-side-link logout-link" href="../login.html"><i class="fa-solid fa-right-from-bracket"></i> Keluar</a></div>
+  </aside>
+  <main class="fg-main">
+    <header class="fg-topbar"><div class="fg-topbar-left"><button class="fg-back" data-sidebar-toggle><i class="fa-solid fa-bars"></i></button><h1>Dashboard Admin</h1></div><div class="fg-topbar-right"><div class="fg-user-pill"><span class="fg-avatar"><i class="fa-solid fa-user-shield"></i></span><div><strong data-user-fullname>Admin</strong><br><small data-user-email>-</small></div></div></div></header>
+    <div class="fg-content fg-content-wide">
+
+      <div class="fg-page-title"><div><h2>Selamat datang kembali, Admin</h2><p>Ringkasan pendaftaran mahasiswa baru dan aktivitas verifikasi.</p></div><a class="fg-btn fg-btn-primary" href="pendaftaran.html">Kelola Pendaftar</a></div>
+      <section class="fg-stats"><div class="fg-stat"><div class="fg-stat-top"><div class="fg-stat-icon"><i class="fa-solid fa-users"></i></div><small>Total</small></div><strong data-admin-total>0</strong><small>Data pendaftaran</small></div><div class="fg-stat"><div class="fg-stat-top"><div class="fg-stat-icon"><i class="fa-solid fa-circle-check"></i></div><small>Diterima</small></div><strong data-admin-accepted>0</strong><small>Lulus verifikasi</small></div><div class="fg-stat"><div class="fg-stat-top"><div class="fg-stat-icon"><i class="fa-solid fa-clock"></i></div><small>Review</small></div><strong data-admin-review>0</strong><small>Menunggu proses</small></div><div class="fg-stat"><div class="fg-stat-top"><div class="fg-stat-icon"><i class="fa-solid fa-circle-xmark"></i></div><small>Ditolak</small></div><strong data-admin-rejected>0</strong><small>Tidak diterima</small></div></section>
+      <div class="fg-grid-2"><div class="fg-card"><div class="fg-card-header"><h3 class="fg-card-title"><i class="fa-solid fa-list"></i> Pendaftar Terbaru</h3></div><div class="fg-card-body fg-admin-table-wrap"><table class="fg-table"><thead><tr><th>Nama</th><th>Program Studi</th><th>Status</th><th>Tanggal</th></tr></thead><tbody id="adminRecentRows"><tr><td colspan="4">Memuat...</td></tr></tbody></table></div></div><div class="fg-card"><div class="fg-card-header"><h3 class="fg-card-title"><i class="fa-solid fa-bell"></i> Aktivitas</h3></div><div class="fg-card-body"><div class="fg-activity"><div class="fg-activity-item"><span class="fg-dot"></span><div><h4>Validasi Pendaftaran</h4><p>Periksa detail data mahasiswa dan dokumen.</p></div></div><div class="fg-activity-item"><span class="fg-dot" style="background:var(--ui-green)"></span><div><h4>Update Status</h4><p>Terima atau tolak pendaftaran.</p></div></div><div class="fg-activity-item"><span class="fg-dot" style="background:var(--ui-orange)"></span><div><h4>Monitoring Kuota</h4><p>Pantau jumlah pendaftar per program studi.</p></div></div></div></div></div></div>
+    </div>
+  </main>
+</div>
+<script src="../js/api.js"></script><script src="../js/figma-ui.js"></script>
+</body>
+</html>

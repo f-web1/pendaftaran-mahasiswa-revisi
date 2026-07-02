@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Portal Universitas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/portal-ui.css">
+</head>
+<body class="auth-body">
+  <main class="auth-wrapper">
+    <section class="auth-left">
+      <a href="index.html" class="auth-brand">
+        <span>
+          <i class="fa-solid fa-graduation-cap"></i>
+        </span>
+        Portal Universitas
+      </a>
+
+      <div class="auth-copy">
+        <h1>Wujudkan Masa Depan Anda Bersama Kami</h1>
+        <p>
+          Bergabunglah dengan komunitas terbaik. Kami menyediakan lingkungan
+          belajar yang inovatif, fasilitas modern, dan tenaga pengajar yang
+          mendukung masa depan Anda.
+        </p>
+
+        <ul>
+          <li><i class="fa-solid fa-check"></i> Pendaftaran online terstruktur</li>
+          <li><i class="fa-solid fa-check"></i> Status seleksi bisa dipantau real-time</li>
+          <li><i class="fa-solid fa-check"></i> Pembayaran dan berkas dalam satu portal</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="auth-right">
+      <div class="auth-form-box">
+        <div class="form-heading">
+          <h2>Selamat Datang</h2>
+          <p>Masuk untuk mengakses portal pendaftaran</p>
+        </div>
+
+        <div class="auth-tabs">
+          <button type="button" class="auth-tab active" data-role="applicant">Mahasiswa</button>
+          <button type="button" class="auth-tab" data-role="admin">Admin</button>
+        </div>
+
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Masukkan email Anda"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <div class="password-field">
+              <input
+                type="password"
+                id="password"
+                placeholder="Masukkan password"
+                autocomplete="current-password"
+                required
+              />
+              <button type="button" class="toggle-password" data-target="password">
+                <i class="fa-regular fa-eye-slash"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-row-between">
+            <label class="remember">
+              <input type="checkbox" />
+              <span>Ingatkan saya</span>
+            </label>
+            <a href="#">Lupa Password?</a>
+          </div>
+
+          <button type="submit" id="loginBtn" class="btn-submit">
+            Masuk
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+
+          <a href="register.html" class="btn-secondary-full">
+            Daftar Akun
+          </a>
+
+          <div class="demo-box">
+            <strong>Akun admin demo:</strong>
+            <span>admin@example.com / admin123</span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/portal-auth.js"></script>
+</body>
+</html>

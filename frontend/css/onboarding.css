@@ -1,0 +1,244 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   BASE
+========================= */
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0b4d75, #0a385d);
+  overflow: hidden;
+}
+
+/* =========================
+   ONBOARDING PAGE
+========================= */
+
+.onboarding-page {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  color: #ffffff;
+  background: linear-gradient(135deg, #0b4d75 0%, #0a385d 100%);
+  padding: 56px 72px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* =========================
+   DECORATION
+========================= */
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.circle-top {
+  width: 280px;
+  height: 280px;
+  top: -90px;
+  right: -80px;
+}
+
+.circle-bottom {
+  width: 220px;
+  height: 220px;
+  left: -70px;
+  bottom: -80px;
+}
+
+/* =========================
+   BRAND
+========================= */
+
+.brand {
+  position: absolute;
+  top: 42px;
+  left: 72px;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 15px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.brand-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+}
+
+.hero-content h1 {
+  max-width: 700px;
+  margin-bottom: 24px;
+
+  font-size: 64px;
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.hero-content p {
+  max-width: 720px;
+
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 20px;
+  line-height: 1.9;
+  font-weight: 400;
+}
+
+/* =========================
+   NEXT BUTTON
+========================= */
+
+.next-button {
+  position: absolute;
+  right: 72px;
+  bottom: 56px;
+  z-index: 3;
+
+  width: 58px;
+  height: 58px;
+  border: none;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.18);
+
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.next-button:hover {
+  background: rgba(255, 255, 255, 0.28);
+  transform: translateX(4px);
+}
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+
+@media (max-width: 992px) {
+  .onboarding-page {
+    padding: 42px 36px;
+  }
+
+  .brand {
+    top: 32px;
+    left: 36px;
+  }
+
+  .hero-content h1 {
+    font-size: 48px;
+  }
+
+  .hero-content p {
+    font-size: 17px;
+  }
+
+  .next-button {
+    right: 36px;
+    bottom: 38px;
+  }
+}
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+
+@media (max-width: 576px) {
+  .onboarding-page {
+    padding: 32px 24px;
+  }
+
+  .brand {
+    top: 24px;
+    left: 24px;
+    font-size: 14px;
+  }
+
+  .brand-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .hero-content {
+    margin-top: 30px;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+    line-height: 1.18;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .next-button {
+    right: 24px;
+    bottom: 28px;
+    width: 52px;
+    height: 52px;
+  }
+
+  .circle-top {
+    width: 220px;
+    height: 220px;
+    top: -90px;
+    right: -100px;
+  }
+
+  .circle-bottom {
+    width: 180px;
+    height: 180px;
+    left: -80px;
+    bottom: -70px;
+  }
+}

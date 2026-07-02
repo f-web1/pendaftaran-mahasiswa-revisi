@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil - Pendaftaran Mahasiswa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/figma-ui.css">
+</head>
+<body>
+<div class="fg-app">
+  <aside class="fg-sidebar">
+    <a class="fg-brand" href="dashboard.html"><span class="fg-brand-icon"><i class="fa-solid fa-graduation-cap"></i></span><span>Portal Mahasiswa</span></a>
+    <div class="fg-sidebar-section">
+      <span class="fg-sidebar-title">Pendaftaran</span>
+      <a class="fg-side-link" href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+      <a class="fg-side-link" href="pendaftaran.html"><i class="fa-solid fa-file-pen"></i> Formulir</a>
+      <a class="fg-side-link" href="status.html"><i class="fa-solid fa-clipboard-check"></i> Status</a>
+      <a class="fg-side-link" href="registrasi-ulang.html"><i class="fa-solid fa-upload"></i> Registrasi Ulang</a>
+      <a class="fg-side-link" href="pembayaran.html"><i class="fa-solid fa-credit-card"></i> Pembayaran</a>
+    </div>
+    <div class="fg-sidebar-section">
+      <span class="fg-sidebar-title">Akademik</span>
+      <a class="fg-side-link" href="profil.html"><i class="fa-solid fa-user"></i> Profil</a>
+      <a class="fg-side-link" href="krs.html"><i class="fa-solid fa-list-check"></i> Pengisian KRS</a>
+      <a class="fg-side-link" href="akademik.html"><i class="fa-solid fa-chart-line"></i> Aktivitas Akademik</a>
+    </div>
+    <div class="fg-sidebar-bottom"><a class="fg-side-link logout-link" href="../login.html"><i class="fa-solid fa-right-from-bracket"></i> Keluar</a></div>
+  </aside>
+  <main class="fg-main">
+    <header class="fg-topbar">
+      <div class="fg-topbar-left"><button class="fg-back" data-sidebar-toggle><i class="fa-solid fa-bars"></i></button><h1>Profil & Informasi Pribadi</h1></div>
+      <div class="fg-topbar-right"><span class="fg-badge fg-badge-blue" data-status-badge><span data-status-text>Mahasiswa</span></span><div class="fg-user-pill"><span class="fg-avatar"><i class="fa-solid fa-user"></i></span><div><strong data-user-firstname>Mahasiswa</strong><br><small data-user-email>-</small></div></div></div>
+    </header>
+    <div class="fg-content fg-content-wide">
+
+      <div class="fg-grid-2">
+        <div class="fg-card"><div class="fg-card-header"><h3 class="fg-card-title"><i class="fa-solid fa-user"></i> Profil & Informasi Pribadi</h3><a href="pendaftaran.html" class="fg-btn fg-btn-sm fg-btn-primary">Edit Data</a></div><div class="fg-card-body">
+          <div style="display:flex;gap:18px;align-items:center;margin-bottom:18px"><div class="fg-avatar" style="width:78px;height:78px;font-size:28px"><i class="fa-solid fa-user-graduate"></i></div><div><h2 style="font-size:18px;margin:0" data-profile-name>-</h2><p class="text-muted" style="font-size:12px;margin:4px 0" data-profile-email>-</p><span class="fg-badge fg-badge-blue" data-profile-program>-</span></div></div>
+          <div class="fg-summary" id="profileInfo"></div>
+        </div></div>
+        <div class="fg-card"><div class="fg-card-header"><h3 class="fg-card-title"><i class="fa-solid fa-circle-info"></i> Informasi Akun</h3></div><div class="fg-card-body"><div class="fg-progress-list"><div class="fg-progress-item"><div class="fg-circle-icon"><i class="fa-solid fa-envelope"></i></div><div><h4>Email Login</h4><p data-user-email>-</p></div></div><div class="fg-progress-item"><div class="fg-circle-icon"><i class="fa-solid fa-user-shield"></i></div><div><h4>Role</h4><p data-user-role>Mahasiswa</p></div></div></div></div></div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="../js/api.js"></script><script src="../js/figma-ui.js"></script>
+</body>
+</html>

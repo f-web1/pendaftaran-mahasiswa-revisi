@@ -1,0 +1,326 @@
+/* ============================================
+   ADMIN SPECIFIC STYLES
+   ============================================ */
+
+/* Admin Sidebar */
+.sidebar-admin {
+    background: var(--gray-900);
+    border-right: none;
+}
+
+.sidebar-admin .sidebar-header {
+    border-bottom-color: var(--gray-800);
+}
+
+.sidebar-admin .brand-text {
+    color: white;
+}
+
+.brand-icon-admin {
+    background: linear-gradient(135deg, #7c3aed, #a78bfa) !important;
+}
+
+.sidebar-admin .nav-section-title {
+    color: var(--gray-500);
+}
+
+.sidebar-admin .sidebar-link {
+    color: var(--gray-400);
+}
+
+.sidebar-admin .sidebar-link:hover {
+    background: var(--gray-800);
+    color: white;
+}
+
+.sidebar-admin .sidebar-link.active {
+    background: rgba(124, 58, 237, 0.15);
+    color: #a78bfa;
+}
+
+.sidebar-admin .sidebar-link.active i {
+    color: #a78bfa;
+}
+
+.sidebar-admin .sidebar-footer {
+    border-top-color: var(--gray-800);
+}
+
+/* Program Studi Stats */
+.prodi-stats {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+}
+
+.prodi-stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.prodi-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.prodi-name {
+    font-size: var(--font-sm);
+    font-weight: 600;
+    color: var(--gray-700);
+}
+
+.prodi-count {
+    font-size: var(--font-xs);
+    color: var(--gray-500);
+}
+
+.prodi-bar {
+    height: 8px;
+    background: var(--gray-100);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.prodi-bar-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 1s ease;
+}
+
+/* Summary List */
+.summary-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.summary-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--gray-100);
+    transition: all var(--transition-fast);
+}
+
+.summary-item:hover {
+    background: var(--gray-50);
+    border-color: var(--gray-200);
+}
+
+.summary-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-base);
+}
+
+.summary-info {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.summary-label {
+    font-size: var(--font-sm);
+    color: var(--gray-600);
+}
+
+.summary-value {
+    font-size: var(--font-sm);
+    font-weight: 700;
+    color: var(--gray-800);
+}
+
+/* Admin Data Table Styles */
+.admin-filter-bar {
+    display: flex;
+    gap: var(--space-3);
+    margin-bottom: var(--space-5);
+    flex-wrap: wrap;
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.filter-group select {
+    padding: 0.5rem 2rem 0.5rem 0.75rem;
+    border: 2px solid var(--gray-200);
+    border-radius: var(--radius-lg);
+    font-size: var(--font-sm);
+    color: var(--gray-700);
+    background: white;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.5rem center;
+    background-size: 1rem;
+}
+
+/* Admin Settings Tabs */
+.settings-tabs {
+    display: flex;
+    gap: var(--space-1);
+    border-bottom: 2px solid var(--gray-200);
+    margin-bottom: var(--space-6);
+}
+
+.settings-tab {
+    padding: var(--space-3) var(--space-5);
+    font-size: var(--font-sm);
+    font-weight: 600;
+    color: var(--gray-500);
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    transition: all var(--transition-fast);
+    cursor: pointer;
+    background: none;
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.settings-tab.active {
+    color: var(--primary-600);
+    border-bottom-color: var(--primary-600);
+}
+
+.settings-tab:hover:not(.active) {
+    color: var(--gray-700);
+}
+
+/* Toggle Switch */
+.toggle-switch {
+    position: relative;
+    width: 44px;
+    height: 24px;
+}
+
+.toggle-switch input {
+    display: none;
+}
+
+.toggle-slider {
+    position: absolute;
+    inset: 0;
+    background: var(--gray-300);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.toggle-slider::after {
+    content: '';
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: white;
+    top: 3px;
+    left: 3px;
+    transition: all var(--transition-fast);
+    box-shadow: var(--shadow-sm);
+}
+
+.toggle-switch input:checked + .toggle-slider {
+    background: var(--primary-500);
+}
+
+.toggle-switch input:checked + .toggle-slider::after {
+    left: 23px;
+}
+
+/* Setting Row */
+.setting-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-4) 0;
+    border-bottom: 1px solid var(--gray-100);
+}
+
+.setting-row:last-child {
+    border-bottom: none;
+}
+
+.setting-info {
+    flex: 1;
+}
+
+.setting-info h4 {
+    font-size: var(--font-sm);
+    font-weight: 600;
+    color: var(--gray-800);
+    margin-bottom: var(--space-1);
+}
+
+.setting-info p {
+    font-size: var(--font-xs);
+    color: var(--gray-500);
+}
+
+/* Program Studi Card */
+.prodi-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-4);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--gray-100);
+    margin-bottom: var(--space-3);
+    transition: all var(--transition-fast);
+}
+
+.prodi-card:hover {
+    background: var(--gray-50);
+    border-color: var(--gray-200);
+}
+
+.prodi-card-info {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.prodi-card-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-lg);
+}
+
+.prodi-card-details h4 {
+    font-size: var(--font-sm);
+    font-weight: 600;
+    color: var(--gray-800);
+    margin-bottom: 2px;
+}
+
+.prodi-card-details p {
+    font-size: var(--font-xs);
+    color: var(--gray-500);
+}
+
+.prodi-card-meta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.prodi-card-meta span {
+    font-size: var(--font-xs);
+    color: var(--gray-500);
+}
